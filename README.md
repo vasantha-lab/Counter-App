@@ -19,7 +19,8 @@ A simple Counter Application built with React.js that allows users to increase, 
 
 ## Output
 
-<img width="1010" height="150" alt="image" src="https://github.com/user-attachments/assets/1d94666b-d40d-4389-8284-765823e8c63a" />
+<img width="1363" height="174" alt="image" src="https://github.com/user-attachments/assets/6292f47a-8f17-4ccd-98ef-3654dd67f860" />
+
 
 ## Author
 
